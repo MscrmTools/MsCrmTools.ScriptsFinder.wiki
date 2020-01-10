@@ -6,6 +6,6 @@ Starting in 2020, Scripts Finder will also be able to edit/create/delete events 
 
 You will find here the documentation on how to use this tool for XrmToolBox
 
-[Loading/Filtering/Exporting scripts](../Loading-Filtering-Exporting-Scripts)
+[Loading/Filtering/Exporting scripts](Loading-Filtering-Exporting-Scripts)
 
-[Edit/Create/Delete events](../Edit-Create-Delete-events)
+[Edit/Create/Delete events](Edit-Create-Delete-events)
